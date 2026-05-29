@@ -1,0 +1,112 @@
+[VULN] https://trace-dev.starbucks.com//google.com
+Status: 302
+Location: https://sts-vis-dev-cloud3.starbucks.com/ofis/?wa=wsignin1.0&wtrealm=https%3a%2f%2ftrace-dev.starbucks.com%2f&wctx=rm%3d0%26id%3dpassive%26ru%3d%252fgoogle.com&wct=2026-05-28T09%3a19%3a56Z&wreply=https%3a%2f%2ftrace-dev.starbucks.com%2f
+
+[VULN] https://trace-systest.starbucks.com//google.com
+Status: 302
+Location: https://sts-vis-cert-cloud3.starbucks.com/ofis/?wa=wsignin1.0&wtrealm=https%3a%2f%2ftrace-systest.starbucks.com%2f&wctx=rm%3d0%26id%3dpassive%26ru%3d%252fgoogle.com&wct=2026-05-28T09%3a27%3a12Z&wreply=https%3a%2f%2ftrace-systest.starbucks.com%2f
+
+[VULN] https://s4.starbucks.com//google.com
+Status: 302
+Location: /login?RelayState=%2Fgoogle.com
+
+[VULN] https://avatars.scmtest.starbucks.com//google.com
+Status: 302
+Location: https://scmtest.starbucks.com/sessions/_auth_request_bounce?return_to=https%3A%2F%2Favatars.scmtest.starbucks.com%2Fgoogle.com
+
+[VULN] https://scmtest.starbucks.com//google.com
+Status: 302
+Location: https://scmtest.starbucks.com/login?return_to=https%3A%2F%2Fscmtest.starbucks.com%2Fgoogle.com
+
+[VULN] https://pages.scmtest.starbucks.com//google.com
+Status: 302
+Location: https://scmtest.starbucks.com/sessions/_auth_request_bounce?return_to=https%3A%2F%2Fpages.scmtest.starbucks.com%2Fgoogle.com
+
+[VULN] https://jira.starbucks.com//google.com
+Status: 302
+Location: https://jira.atlassian.starbucks.com/google.com
+
+[VULN] https://shop.starbucks.com//google.com
+Status: 301
+Location: https://www.shop.starbucks.com:443/google.com
+
+[VULN] https://bits.starbucks.com//google.com
+Status: 302
+Location: /login?RelayState=%2Fgoogle.com
+
+[VULN] https://jira-test.starbucks.com//google.com
+Status: 302
+Location: https://jira-test.atlassian.starbucks.com/google.com
+
+[VULN] https://cappromo.starbucks.com//google.com
+Status: 302
+Location: /SharedPortal/ContactAdmin?aspxerrorpath=/google.com
+
+[VULN] https://locationexchange-ct.starbucks.com//google.com
+Status: 302
+Location: /login?RelayState=%2Fgoogle.com
+
+[VULN] https://confluence-test.starbucks.com//google.com
+Status: 302
+Location: https://confluence-test.atlassian.starbucks.com/google.com
+
+[VULN] https://uploads.scmtest.starbucks.com//google.com
+Status: 301
+Location: https://scmtest.starbucks.com/google.com
+
+[VULN] https://www.athome.starbucks.com//google.com
+Status: 301
+Location: https://athome.starbucks.com/google.com
+
+[VULN] https://confluence.starbucks.com//google.com
+Status: 302
+Location: https://confluence.atlassian.starbucks.com/google.com
+
+[VULN] https://stories.starbucks.com//google.com
+Status: 301
+Location: https://about.starbucks.com/google.com
+
+[VULN] https://s4-poc.starbucks.com//google.com
+Status: 302
+Location: /login?RelayState=%2Fgoogle.com
+
+[VULN] https://app.starbucks.com//google.com
+Status: 301
+Location: https://www.starbucks.com/google.com
+
+[VULN] https://assets.scmtest.starbucks.com//google.com
+Status: 301
+Location: https://scmtest.starbucks.com/google.com
+
+[VULN] https://trace-cert.starbucks.com//google.com
+Status: 302
+Location: https://sts-vis-cert-cloud3.starbucks.com/ofis/?wa=wsignin1.0&wtrealm=https%3a%2f%2ftrace-cert.starbucks.com%2f&wctx=rm%3d0%26id%3dpassive%26ru%3d%252fgoogle.com&wct=2026-05-28T10%3a11%3a43Z&wreply=https%3a%2f%2ftrace-cert.starbucks.com%2f
+
+[VULN] https://customerservice.starbucks.com//google.com
+Status: 302
+Location: /auth_redirect.do?sysparm_stack=no&sysparm_url=https%3A%2F%2Fsts-vis-cloud1.starbucks.com%2Fofis%2F%3FSAMLRequest%3DnVLPb9owFP5XIt%252BTOGEjYBEkBqqK1HZRYTvsMhnnMaw5dur3TNf%252FviGkou2Bw655n7%252BfmaFsTN6KRaCDfYSnAEjRv8ZYFOdLyYK3wknUKKxsAAUpsVnc34k84aL1jpxyhkULRPCknV06i6EBvwF%252F1Ap%252BPN6V7EDUokhTFZBcd8PzLUGSfhfUX0yUa1JE99tDrT0oSmrHolVnRlt5Yr1wIGF81Bgr40KdfaJwe40pi26cV9BHKtleGgQWrVcl2zwsueKTrBip0Zcs41xN90W9G9djOYWp2k2KUQfESiLqI1yeIgZY207JUslyno9j%252FjXOJ9uMi6wQPE%252BKYvyLRdVQxjdta23%252FXG9udwahuN1uq7j6vtn2BEddg3%252Fo0P9d2s8O2RfWqbD5rF9R9BH8%252B2Gvu5Nva7L5pfdB9gCmTQYzsXXPJxuz9L3OoNqKU5D1qnJGq5doYYx7XnqQ1IUjH6DfqZF03crpi67jfQ8V5KVFDZZYOh9EP%252F6881c%253D%26RelayState%3Dhttps%253A%252F%252Fcustomerservice.starbucks.com%252Fsaml_redirector.do%253Fsysparm_nostack%253Dtrue%2526sysparm_uri%253D%25252Fnav_to.do%25253Furi%25253D%2525252Fgoogle.com
+
+[VULN] https://gist.scmtest.starbucks.com//google.com
+Status: 302
+Location: https://scmtest.starbucks.com/sessions/_auth_request_bounce?return_to=https%3A%2F%2Fgist.scmtest.starbucks.com%2Fgoogle.com
+
+[VULN] https://trace.starbucks.com//google.com
+Status: 302
+Location: https://sts-vis-cloud3.starbucks.com/ofis/?wa=wsignin1.0&wtrealm=https%3a%2f%2ftrace.starbucks.com%2f&wctx=rm%3d0%26id%3dpassive%26ru%3d%252fgoogle.com&wct=2026-05-28T10%3a17%3a16Z&wreply=https%3a%2f%2ftrace.starbucks.com%2f
+
+[VULN] https://reply.scmtest.starbucks.com//google.com
+Status: 301
+Location: https://scmtest.starbucks.com/google.com
+
+[VULN] https://s4-preprod.starbucks.com//google.com
+Status: 302
+Location: /login?RelayState=%2Fgoogle.com
+
+[VULN] https://traceability.starbucks.com//google.com
+Status: 301
+Location: https://about.starbucks.com/stories/category/people-impact/farmers/google.com
+
+[VULN] https://test.developer.starbucks.com//google.com
+Status: 302
+Location: https://developer.starbucks.com/google.com
+
